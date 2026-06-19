@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steam и Valve</title>
+
+<style>
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#0f1923,#1b2838);
+    color:white;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(23,26,33,0.95);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.4);
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:20px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#66c0f4;
+    background:rgba(102,192,244,0.1);
+}
+
+.hero{
+    text-align:center;
+    padding:130px 20px 80px;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:10px;
+    color:#66c0f4;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+    color:#c7d5e0;
+}
+
+.section{
+    max-width:1100px;
+    margin:40px auto;
+    padding:30px;
+}
+
+.card{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:#1b2838;
+    padding:25px;
+    border-radius:20px;
+    margin-bottom:35px;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width: 220px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.logo-img{
+    object-fit: contain !important;
+    background: white;
+    padding: 10px;
+}
+
+.card-text h2{
+    color:#66c0f4;
+    margin-top:0;
+}
+
+.card-text p{
+    color:#c7d5e0;
+    line-height:1.7;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#171a21;
+    color:#8f98a0;
+}
+
+@media(max-width:768px){
+.card{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:38px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#steam">Что такое Steam?</a>
+<a href="#valve">Компания Valve</a>
+<a href="#features">Возможности</a>
+<a href="#popular">Популярность</a>
+<a href="#community">Сообщество</a>
+<a href="#future">Будущее</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>STEAM</h1>
+<p>
+Крупнейшая игровая платформа в мире, объединяющая миллионы игроков,
+тысячи игр и огромное сообщество.
+</p>
+</section>
+
+<div class="section">
+
+<div class="card" id="steam">
+<img src="img/steam-logo.png" alt="Steam" class="logo-img">
+<div class="card-text">
+<h2>Что такое Steam?</h2>
+<p>
+Steam — крупнейшая цифровая платформа для покупки, скачивания и запуска компьютерных игр.
+Сервис был создан компанией Valve и официально запущен в 2003 году.
+Сегодня Steam объединяет миллионы игроков по всему миру.
+</p>
+</div>
+</div>
+
+<div class="card" id="valve">
+<img src="img/valve-logo.png" alt="Valve" class="logo-img">
+<div class="card-text">
+<h2>Компания Valve</h2>
+<p>
+Valve Corporation — американская компания, основанная в 1996 году
+Гейбом Ньюэллом и Майком Харрингтоном.
+Компания известна такими играми как Half-Life, Counter-Strike,
+Dota 2 и Portal.
+</p>
+</div>
+</div>
+
+<div class="card" id="features">
+<img src="img/steam-store.jpg" alt="Возможности" class="logo-img">
+<div class="card-text">
+<h2>Возможности Steam</h2>
+<p>
+Steam позволяет покупать игры, получать достижения,
+общаться с друзьями, создавать сообщества,
+использовать облачные сохранения и автоматически обновлять игры.
+</p>
+</div>
+</div>
+
+<div class="card" id="popular">
+<img src="img/steam-library.jpg" alt="Популярность" class="logo-img">
+<div class="card-text">
+<h2>Популярность</h2>
+<p>
+На платформе доступны десятки тысяч игр разных жанров:
+шутеры, стратегии, RPG, симуляторы и инди-проекты.
+Каждый день Steam посещают миллионы пользователей.
+</p>
+</div>
+</div>
+
+<div class="card" id="community">
+<img src="img/steam-community.jpg" alt="Сообщество" class="logo-img">
+<div class="card-text">
+<h2>Сообщество</h2>
+<p>
+Игроки могут добавлять друзей, обмениваться предметами,
+оставлять отзывы, публиковать скриншоты и участвовать
+в обсуждениях любимых игр.
+</p>
+</div>
+</div>
+
+<div class="card" id="future">
+<img src="img/steam-deck.jpg" alt="Будущее" class="logo-img">
+<div class="card-text">
+<h2>Будущее платформы</h2>
+<p>
+Valve продолжает развивать Steam, улучшая интерфейс,
+безопасность и производительность платформы.
+Благодаря постоянным обновлениям Steam остаётся лидером рынка.
+</p>
+</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Steam & Valve | Учебный проект
+</footer>
+
+</body>
+</html>
